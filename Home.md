@@ -24,7 +24,7 @@
 + [股票舆情分析](./docs/examples/demo.md)
 
 # 系统架构
-![architecture](./docs/assets/images/architecture.jpg)
+![architecture](https://github.com/didichuxing/horoscopeai/blob/main/docs/assets/images/architecture.jpg)
 
 星盘框架是分布式系统，分为三层:
 + 接入层: 系统会接收来自HTTP或消息队列中的数据，按编制和编排的逻辑向微服务分发流量，并产生埋点日志。
